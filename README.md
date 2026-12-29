@@ -77,13 +77,15 @@ xlabel("Time (s)");
 ylabel("Amplitude");
 ```
 # TABULATION
-<img width="839" height="1600" alt="image" src="https://github.com/user-attachments/assets/b24fc09b-9d98-4933-bdd6-b530db7ce8a9" />
+<img width="1280" height="716" alt="WhatsApp Image 2026-12-29 at 1 24 45 PM" src="https://github.com/user-attachments/assets/595932b8-c2b3-4b53-b72e-157858c82ff6" />
 
 # CALCULATION
-<img width="1076" height="1599" alt="image" src="https://github.com/user-attachments/assets/4488eb09-81ae-43f0-9f17-68f3393c084c" />
-<img width="1370" height="1600" alt="image" src="https://github.com/user-attachments/assets/ad46a804-1a45-42c0-82b0-24c28d603849" />
+<img width="1080" height="1101" alt="image" src="https://github.com/user-attachments/assets/a10166c3-edcd-4d26-9a79-d4b297971663" />
+<img width="1080" height="934" alt="image" src="https://github.com/user-attachments/assets/68772da2-3be4-409a-88a3-87ea0d1e81fc" />
+
 # MODEL GRAPH
-![Uploading image.png…]()
+<img width="919" height="1280" alt="image" src="https://github.com/user-attachments/assets/d3ed118e-f9ae-4423-bdac-ac8dcdc8b4cf" />
+
 
 
 # RESULT
